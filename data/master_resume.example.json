@@ -1,0 +1,107 @@
+{
+  "full_name": "Jordan Rivera",
+  "headline": "Backend Software Engineer",
+  "email": "jordan.rivera@example.com",
+  "phone": "+1-555-0142",
+  "location": "Austin, TX",
+  "github": "https://github.com/jordanrivera",
+  "linkedin": "https://linkedin.com/in/jordanrivera",
+  "summary": null,
+  "skills": [
+    { "name": "Python", "category": "Languages", "weight": 10 },
+    { "name": "SQL", "category": "Data", "weight": 9 },
+    { "name": "FastAPI", "category": "Frameworks", "weight": 9 },
+    { "name": "PostgreSQL", "category": "Data", "weight": 8 },
+    { "name": "Docker", "category": "DevOps", "weight": 8 },
+    { "name": "AWS", "category": "Cloud", "weight": 8 },
+    { "name": "React", "category": "Frontend", "weight": 7 },
+    { "name": "Leadership", "category": "Soft", "weight": 5 }
+  ],
+  "experiences": [
+    {
+      "company": "DataForge",
+      "title": "Software Engineer",
+      "location": "Austin, TX",
+      "start_date": "2022",
+      "end_date": "Present",
+      "industry": "SaaS",
+      "bullets": [
+        {
+          "text": "Designed and shipped a FastAPI microservice handling 12M+ requests/day with p99 latency under 80ms.",
+          "keywords": "fastapi, python, performance",
+          "category": "backend",
+          "impact_score": 9
+        },
+        {
+          "text": "Migrated a 400GB analytics workload from MySQL to PostgreSQL, cutting query costs 35%.",
+          "keywords": "postgresql, sql, migration",
+          "category": "data",
+          "impact_score": 8
+        },
+        {
+          "text": "Containerized 9 services with Docker and automated deploys on AWS ECS.",
+          "keywords": "docker, aws, devops",
+          "category": "devops",
+          "impact_score": 7
+        },
+        {
+          "text": "Mentored 3 junior engineers and led the API design review guild.",
+          "keywords": "leadership, mentoring",
+          "category": "leadership",
+          "impact_score": 6
+        }
+      ]
+    },
+    {
+      "company": "BrightLabs",
+      "title": "Junior Developer",
+      "location": "Remote",
+      "start_date": "2020",
+      "end_date": "2022",
+      "industry": "EdTech",
+      "bullets": [
+        {
+          "text": "Built React dashboards consumed by 20k weekly active users.",
+          "keywords": "react, frontend",
+          "category": "frontend",
+          "impact_score": 6
+        },
+        {
+          "text": "Wrote 300+ unit and integration tests, raising coverage from 41% to 88%.",
+          "keywords": "testing, python",
+          "category": "quality",
+          "impact_score": 7
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "ATS Resume Optimizer",
+      "description": "Open-source tool that scores resumes against job descriptions using TF-IDF.",
+      "technologies": "Python, FastAPI, scikit-learn",
+      "keywords": "nlp, fastapi, python",
+      "url": "https://github.com/jordanrivera/ats-optimizer",
+      "difficulty": 7,
+      "impact_score": 8
+    },
+    {
+      "title": "RealTime Chat",
+      "description": "WebSocket chat app with presence and typing indicators.",
+      "technologies": "TypeScript, React, Node.js",
+      "keywords": "react, websockets, typescript",
+      "difficulty": 6,
+      "impact_score": 6
+    }
+  ],
+  "education": [
+    {
+      "school": "University of Texas at Austin",
+      "degree": "B.S.",
+      "field_of_study": "Computer Science",
+      "start_date": "2016",
+      "end_date": "2020",
+      "gpa": "3.7"
+    }
+  ]
+}

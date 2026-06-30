@@ -1,0 +1,16 @@
+Rewrite the candidate's professional summary to target the role below.
+
+Role: {title}
+Company: {company}
+
+Candidate profile:
+{resume_brief}
+
+Job description:
+{job_description}
+
+Guidelines:
+- 2-3 sentences, first-person implied (no "I").
+- Lead with the candidate's strongest, most relevant qualifications.
+- Mirror key terminology from the job description where truthful.
+- Quantify impact where the source material supports it.

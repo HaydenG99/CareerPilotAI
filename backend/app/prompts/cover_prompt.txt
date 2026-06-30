@@ -1,0 +1,18 @@
+Write a tailored cover letter for the following candidate and role.
+
+Role: {title}
+Company: {company}
+Desired tone: {tone}
+
+Candidate profile:
+{resume_brief}
+
+Job description:
+{job_description}
+
+Guidelines:
+- 3-4 short paragraphs, under 350 words.
+- Open with genuine, specific interest in {company} and the {title} role.
+- Connect 2-3 of the candidate's concrete achievements to the job's needs.
+- Avoid clichés ("team player", "fast learner") and generic filler.
+- Close with a confident, forward-looking call to action.

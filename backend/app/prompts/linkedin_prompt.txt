@@ -1,0 +1,12 @@
+Optimize the candidate's LinkedIn headline and About section for their target role.
+
+Target role: {title}
+
+Candidate profile:
+{resume_brief}
+
+Guidelines:
+- Headline: under 220 characters, keyword-rich, value-focused.
+- About: 3-4 short paragraphs, first-person, approachable but professional.
+- Surface the candidate's specialties and measurable wins.
+- End with a clear note on what opportunities they are open to.

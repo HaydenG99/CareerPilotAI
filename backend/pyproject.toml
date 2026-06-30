@@ -1,0 +1,27 @@
+[project]
+name = "careerpilot-backend"
+version = "0.1.0"
+description = "CareerPilot AI backend — layered FastAPI service."
+requires-python = ">=3.11"
+
+[tool.ruff]
+line-length = 88
+target-version = "py311"
+src = ["."]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "ARG", "SIM"]
+ignore = ["B008"]  # FastAPI uses callables in argument defaults (Depends).
+
+[tool.ruff.lint.isort]
+known-first-party = ["app"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.mypy]
+python_version = "3.11"
+warn_unused_ignores = false
+ignore_missing_imports = true
+plugins = []
